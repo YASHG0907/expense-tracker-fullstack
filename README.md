@@ -721,39 +721,6 @@ expense-tracker-fullstack/
 
 ---
 
-## 📊 Build Progress
-
-| Day       | What Was Built                                                           | Status  |
-| --------- | ---------------------------------------------------------------------------- | ------- |
-| Day 1     | Environment setup, Git, GitHub repo, folder structure                        | ✅ Done |
-| Day 2     | Express server, MySQL schema with 5 tables and composite indexes             | ✅ Done |
-| Day 3     | JWT auth — register, login, protected routes, bcrypt, Joi validation         | ✅ Done |
-| Day 4     | Expense CRUD API — GET/POST/PUT/DELETE, ownership checks, CSV export         | ✅ Done |
-| Day 5     | Z-score anomaly detection algorithm                                          | ✅ Done |
-| Day 6     | Group expenses and debt-simplification settlements                           | ✅ Done |
-| Day 7     | Unified analytics endpoints, upgraded global error handler                   | ✅ Done |
-| Day 8     | React + Vite frontend scaffold, routing, auth context, design system         | ✅ Done |
-| Day 9     | Login and register forms wired to backend                                    | ✅ Done |
-| Day 10    | Expense list and CRUD modal UI                                               | ✅ Done |
-| Day 11    | Dashboard wired to real data — bar and pie charts                            | ✅ Done |
-| Day 12    | Anomaly alert banners, budget progress bar, CSV export                       | ✅ Done |
-| Day 13    | Groups UI — create, invite, shared expenses, settlements                     | ✅ Done |
-| Day 14    | Navigation bar, mobile responsive polish across all pages                    | ✅ Done |
-| Day 15    | Jest unit tests — anomaly detection and settlement algorithms                | ✅ Done |
-| Day 16    | Supertest integration tests — auth and expense APIs, ownership security      | ✅ Done |
-| Day 17    | Measured EXPLAIN before/after on a 20,000-row synthetic dataset              | ✅ Done |
-| Day 18    | Dockerfiles for server and client, tested standalone                         | ✅ Done |
-| Day 19    | Docker Compose — full stack orchestration, healthcheck-gated startup         | ✅ Done |
-| Day 20    | Budget-exceeded email alerts via Nodemailer, with spam prevention            | ✅ Done |
-| Day 21    | Environment-aware Morgan logging, request ID tracing, full integration check | ✅ Done |
-| Day 22    | Backend deployed live — Render + Aiven MySQL                                 | ✅ Done |
-| Day 23    | Frontend deployed live — Vercel, connected end-to-end to the live backend    | ✅ Done |
-| Day 24    | GitHub Actions CI pipeline, live status badge, final README polish           | ✅ Done |
-
-**Project complete — live, tested, documented, and continuously integrated.**
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
